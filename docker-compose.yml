@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: lti-postgres
+    container_name: ats-lti-postgres
     restart: unless-stopped
     ports:
       - "5432:5432"
