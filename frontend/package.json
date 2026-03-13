@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "stop": "kill $(lsof -ti :5173) 2>/dev/null || true",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"

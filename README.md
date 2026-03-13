@@ -104,6 +104,12 @@ npm run dev
 
 Available at: `http://localhost:3000`
 
+To stop it:
+
+```bash
+npm run stop
+```
+
 Health check endpoints:
 - `GET /health` → `{ ok: true }`
 - `GET /health/db` → `{ ok: true, db: "up" }`
@@ -116,6 +122,12 @@ npm run dev
 ```
 
 Available at: `http://localhost:5173`
+
+To stop it:
+
+```bash
+npm run stop
+```
 
 ### 5. Run tests (TDD)
 
