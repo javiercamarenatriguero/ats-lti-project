@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs  ← ** ensures nested dirs are matched
+**/dist/
+**/build/
+**/coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# IDEs
+.idea/
+*.iml
+
+# PostgreSQL / Docker volumes
+*.dump
+postgres-data/
+
+# Testing artifacts
+test-results/
+playwright-report/
+
+# Misc
+tmp/
+temp/
+*.pem
