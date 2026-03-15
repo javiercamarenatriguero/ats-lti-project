@@ -1,6 +1,6 @@
 # Implementation Plan: Añadir Candidato al Sistema
 
-**Branch**: `001-add-candidate` | **Date**: 2026-03-13 | **Spec**: [spec.md](spec.md)
+**Branch**: `001-add-candidate` | **Date**: 2026-03-13 → 2026-03-15 | **Spec**: [spec.md](spec.md)
 **Input**: Feature specification from `/specs/001-add-candidate/spec.md`
 
 ## Summary

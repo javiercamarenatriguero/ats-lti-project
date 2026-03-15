@@ -1,26 +1,38 @@
-import React from 'react';
-import logo from './logo.svg';
+import React, { useState, useRef, useEffect } from 'react';
 import './App.css';
+import AddCandidateButton from './features/candidate/components/AddCandidateButton';
+import AddCandidateForm from './features/candidate/components/AddCandidateForm';
 
 function App() {
+  const [showForm, setShowForm] = useState(false);
+  const formRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (showForm) {
+      formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }, [showForm]);
+
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <h1>LTI Talent Tracking System</h1>
+        {!showForm && (
+          <AddCandidateButton onClick={() => setShowForm(true)} />
+        )}
       </header>
+
+      {showForm && (
+        <main ref={formRef} style={{ padding: '24px' }}>
+          <AddCandidateForm
+            onSuccess={() => setShowForm(false)}
+            onCancel={() => setShowForm(false)}
+          />
+        </main>
+      )}
     </div>
   );
 }
 
 export default App;
+

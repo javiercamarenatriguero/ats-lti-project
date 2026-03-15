@@ -112,13 +112,13 @@ frontend/src/features/candidate/
 
 ### 3.2 Tasks
 
-- [ ] T028 [P] Create `features/candidate/services/candidateApiService.ts` — `addCandidate(payload)` builds `FormData`, POSTs to `/api/candidates`, returns `CandidateResponse`; throws descriptive `Error` for non-2xx responses
-- [ ] T029 [P] Create `features/candidate/components/AddCandidateButton.tsx` — button labelled "+ Add Candidate"; accepts `onClick: () => void`; keyboard-navigable, `aria-label` set
-- [ ] T030 Create `features/candidate/components/AddCandidateForm.tsx` — React Hook Form with: required `firstName`, `lastName`, `email` (format rule); optional `phone`, `address`; dynamic `educations` array via `useFieldArray` (institution, degree, startYear, endYear); dynamic `workExperiences` array via `useFieldArray` (company, jobTitle, startDate, endDate, description); file input for CV; on submit calls `addCandidate`; shows success message on resolve; shows error banner on reject
-- [ ] T031 [P] Create `features/candidate/components/AddCandidateForm.css` — styles for form container, field groups, inline error text, file input, array-entry add/remove buttons, success banner (green), error banner (red), responsive at 375 px min-width
-- [ ] T032 Update `frontend/src/App.tsx` — import from `features/candidate/components/`; add `useRef<HTMLElement>` on `<main>` + `useEffect` that calls `scrollIntoView({ behavior: 'smooth', block: 'start' })` when `showForm` becomes `true`
-- [ ] T033 [P] Create `features/candidate/tests/AddCandidateForm.test.tsx` — RTL tests: ① renders required fields, ② empty submit shows validation errors, ③ invalid email shows format error, ④ successful submit shows confirmation, ⑤ API error shows error banner, ⑥ Add Education appends row, ⑦ Cancel calls onCancel
-- [ ] T034 Update `frontend/jest.config.js` — add `src/features/` to `roots` so feature-slice tests are discovered
+- [x] T028 [P] Create `features/candidate/services/candidateApiService.ts` — `addCandidate(payload)` builds `FormData`, POSTs to `/api/candidates`, returns `CandidateResponse`; throws descriptive `Error` for non-2xx responses
+- [x] T029 [P] Create `features/candidate/components/AddCandidateButton.tsx` — button labelled "+ Add Candidate"; accepts `onClick: () => void`; keyboard-navigable, `aria-label` set
+- [x] T030 Create `features/candidate/components/AddCandidateForm.tsx` — React Hook Form with: required `firstName`, `lastName`, `email` (format rule); optional `phone`, `address`; dynamic `educations` array via `useFieldArray` (institution, degree, startYear, endYear); dynamic `workExperiences` array via `useFieldArray` (company, jobTitle, startDate, endDate, description); file input for CV; on submit calls `addCandidate`; shows success message on resolve; shows error banner on reject
+- [x] T031 [P] Create `features/candidate/components/AddCandidateForm.css` — styles for form container, field groups, inline error text, file input, array-entry add/remove buttons, success banner (green), error banner (red), responsive at 375 px min-width
+- [x] T032 Update `frontend/src/App.tsx` — import from `features/candidate/components/`; add `useRef<HTMLElement>` on `<main>` + `useEffect` that calls `scrollIntoView({ behavior: 'smooth', block: 'start' })` when `showForm` becomes `true`
+- [x] T033 [P] Create `features/candidate/tests/AddCandidateForm.test.tsx` — RTL tests: ① renders required fields, ② empty submit shows validation errors, ③ invalid email shows format error, ④ successful submit shows confirmation, ⑤ API error shows error banner, ⑥ Add Education appends row, ⑦ Cancel calls onCancel
+- [x] T034 Update `frontend/jest.config.js` — add `src/features/` to `roots` so feature-slice tests are discovered
 
 **Checkpoint G3**: `cd frontend && npm test -- --watchAll=false` — all 8 tests pass. Browser: click Add Candidate → page scrolls to form → submit → success message shown.
 
