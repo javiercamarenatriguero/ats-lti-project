@@ -33,14 +33,14 @@ wire up shared infrastructure. Everything that G2 and G3 depend on.
 
 ### 1.1 Project Setup
 
-- [ ] T001 [P] Create `backend/uploads/` directory and add `uploads/` to `backend/.gitignore`
-- [ ] T002 [P] Install backend packages: `npm install multer cors && npm install --save-dev @types/multer @types/cors`
-- [ ] T003 [P] Install frontend package: `npm install react-hook-form`
+- [x] T001 [P] Create `backend/uploads/` directory and add `uploads/` to `backend/.gitignore`
+- [x] T002 [P] Install backend packages: `npm install multer cors && npm install --save-dev @types/multer @types/cors`
+- [x] T003 [P] Install frontend package: `npm install react-hook-form`
 
 ### 1.2 Database Schema
 
-- [ ] T004 Extend `backend/prisma/schema.prisma` — add `Candidate`, `Education`, `WorkExperience`, and `CvDocument` models as specified in `specs/001-add-candidate/data-model.md`; preserve the existing `User` model
-- [ ] T005 Run `npx prisma migrate dev --name add-candidate-model` then `npx prisma generate`
+- [x] T004 Extend `backend/prisma/schema.prisma` — add `Candidate`, `Education`, `WorkExperience`, and `CvDocument` models as specified in `specs/001-add-candidate/data-model.md`; preserve the existing `User` model
+- [x] T005 Run `npx prisma migrate dev --name add-candidate-model` then `npx prisma generate`
 
 ### 1.3 Domain Layer (`backend/src/domain/candidate/`)
 
