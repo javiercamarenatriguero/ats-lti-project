@@ -71,11 +71,11 @@ full REST API consumable by the frontend.
 
 ### 2.1 Application Layer (`backend/src/application/candidate/`)
 
-- [ ] T016 [P] Create `dto/CreateCandidateDTO.ts` and `dto/CandidateResponseDTO.ts` — typed DTOs for input and output; `CandidateResponseDTO` never exposes `storagePath`
-- [ ] T017 Create `CandidateMapper.ts` — static `toResponseDTO(candidate)` maps domain `Candidate` to `CandidateResponseDTO`; serialises `Date` fields to ISO strings
-- [ ] T018 Create `CreateCandidateUseCase.ts` — checks `existsByEmail`, builds domain objects, calls `repo.save`, returns DTO; validation errors propagate naturally from domain constructors
-- [ ] T019 [P] Create `GetCandidateByIdUseCase.ts` — calls `repo.findById`, throws `CandidateNotFoundError` if null, returns DTO
-- [ ] T020 [P] Create `GetAllCandidatesUseCase.ts` — calls `repo.findAll`, maps results to DTOs array
+- [x] T016 [P] Create `dto/CreateCandidateDTO.ts` and `dto/CandidateResponseDTO.ts` — typed DTOs for input and output; `CandidateResponseDTO` never exposes `storagePath`
+- [x] T017 Create `CandidateMapper.ts` — static `toResponseDTO(candidate)` maps domain `Candidate` to `CandidateResponseDTO`; serialises `Date` fields to ISO strings
+- [x] T018 Create `CreateCandidateUseCase.ts` — checks `existsByEmail`, builds domain objects, calls `repo.save`, returns DTO; validation errors propagate naturally from domain constructors
+- [x] T019 [P] Create `GetCandidateByIdUseCase.ts` — calls `repo.findById`, throws `CandidateNotFoundError` if null, returns DTO
+- [x] T020 [P] Create `GetAllCandidatesUseCase.ts` — calls `repo.findAll`, maps results to DTOs array
 
 ### 2.2 Interfaces Layer (`backend/src/interfaces/`)
 
