@@ -79,10 +79,10 @@ full REST API consumable by the frontend.
 
 ### 2.2 Interfaces Layer (`backend/src/interfaces/`)
 
-- [ ] T021 Create `middleware/upload.ts` — multer disk-storage config: `UPLOADS_DIR` env-var destination, random suffix filename, PDF/DOCX MIME filter, 10 MB size limit
-- [ ] T022 Create `http/controllers/CandidateController.ts` — `getAll`, `create`, `getById` methods; parses `educations`/`workExperiences` JSON strings from multipart body; catches `AppError` → maps `statusCode` to HTTP status; unknown errors → 500
-- [ ] T023 Create `http/routes/candidates.ts` — exports `createCandidateRouter(repo?: ICandidateRepository)` factory (enables test injection); wires `GET /`, `POST /`, `GET /:id`; wraps `upload.single('cv')` in inline error handler; includes all Swagger JSDoc `@swagger` annotations for the three endpoints
-- [ ] T024 Update `backend/src/index.ts` — mount `candidateRouter` at `/api/candidates`; configure Swagger with `apis: ['./src/interfaces/http/routes/*.ts']`; remove duplicate `PrismaClient` instantiation
+- [x] T021 Create `middleware/upload.ts` — multer disk-storage config: `UPLOADS_DIR` env-var destination, random suffix filename, PDF/DOCX MIME filter, 10 MB size limit
+- [x] T022 Create `http/controllers/CandidateController.ts` — `getAll`, `create`, `getById` methods; parses `educations`/`workExperiences` JSON strings from multipart body; catches `AppError` → maps `statusCode` to HTTP status; unknown errors → 500
+- [x] T023 Create `http/routes/candidates.ts` — exports `createCandidateRouter(repo?: ICandidateRepository)` factory (enables test injection); wires `GET /`, `POST /`, `GET /:id`; wraps `upload.single('cv')` in inline error handler; includes all Swagger JSDoc `@swagger` annotations for the three endpoints
+- [x] T024 Update `backend/src/index.ts` — mount `candidateRouter` at `/api/candidates`; configure Swagger with `apis: ['./src/interfaces/http/routes/*.ts']`; remove duplicate `PrismaClient` instantiation
 
 ### 2.3 Backend Tests (`backend/src/tests/`)
 
