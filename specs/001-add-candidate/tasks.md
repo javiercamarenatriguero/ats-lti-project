@@ -54,9 +54,9 @@ wire up shared infrastructure. Everything that G2 and G3 depend on.
 
 ### 1.4 Infrastructure Layer (`backend/src/infrastructure/`)
 
-- [ ] T013 [P] Create `prismaClient.ts` — exports shared `PrismaClient` singleton
-- [ ] T014 Create `persistence/CandidatePrismaMapper.ts` — static `toDomain(raw)` maps Prisma result (with all relations) to `Candidate` domain object using `Email`, `Education`, `WorkExperience`, `CvDocument` constructors
-- [ ] T015 Create `persistence/PrismaCandidateRepository.ts` — implements `ICandidateRepository`; `save` uses `prisma.candidate.create` with nested creates; `findById` and `findAll` use `include` for all relations (ordered by `createdAt desc`); `existsByEmail` uses `findUnique`
+- [x] T013 [P] Create `prismaClient.ts` — exports shared `PrismaClient` singleton
+- [x] T014 Create `persistence/CandidatePrismaMapper.ts` — static `toDomain(raw)` maps Prisma result (with all relations) to `Candidate` domain object using `Email`, `Education`, `WorkExperience`, `CvDocument` constructors
+- [x] T015 Create `persistence/PrismaCandidateRepository.ts` — implements `ICandidateRepository`; `save` uses `prisma.candidate.create` with nested creates; `findById` and `findAll` use `include` for all relations (ordered by `createdAt desc`); `existsByEmail` uses `findUnique`
 
 **Checkpoint G1**: Domain compiles without errors (`npx tsc --noEmit`). Prisma migration applied. Repository interface and implementation in place.
 
