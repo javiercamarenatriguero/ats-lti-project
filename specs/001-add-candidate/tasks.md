@@ -44,13 +44,13 @@ wire up shared infrastructure. Everything that G2 and G3 depend on.
 
 ### 1.3 Domain Layer (`backend/src/domain/candidate/`)
 
-- [ ] T006 [P] Create `errors/CandidateErrors.ts` — `AppError` (base, with `statusCode`), `DuplicateEmailError` (409), `CandidateNotFoundError` (404); apply `Object.setPrototypeOf(this, new.target.prototype)` in each constructor to fix ES5 `instanceof` checks
-- [ ] T007 [P] Create `valueObjects/Email.ts` — validates format with regex, normalises to lowercase, throws `AppError(400)` on invalid input
-- [ ] T008 [P] Create `Education.ts` — child entity with optional `id`; throws `AppError(400)` when `endYear < startYear`
-- [ ] T009 [P] Create `WorkExperience.ts` — child entity with optional `id`; parses `startDate`/`endDate` as `Date`; throws `AppError(400)` when `endDate < startDate` or dates are invalid
-- [ ] T010 [P] Create `CvDocument.ts` — value object holding `storagePath`, `originalFilename`, `mimeType`, `fileSize`, `uploadedAt`
-- [ ] T011 Create `Candidate.ts` — aggregate root; throws `AppError(400)` when `firstName` or `lastName` is blank; trims names and phone/address; owns `Education[]`, `WorkExperience[]`, and optional `CvDocument`
-- [ ] T012 Create `ICandidateRepository.ts` — interface with `save(candidate)`, `findById(id)`, `findAll()`, `existsByEmail(email)`
+- [x] T006 [P] Create `errors/CandidateErrors.ts` — `AppError` (base, with `statusCode`), `DuplicateEmailError` (409), `CandidateNotFoundError` (404); apply `Object.setPrototypeOf(this, new.target.prototype)` in each constructor to fix ES5 `instanceof` checks
+- [x] T007 [P] Create `valueObjects/Email.ts` — validates format with regex, normalises to lowercase, throws `AppError(400)` on invalid input
+- [x] T008 [P] Create `Education.ts` — child entity with optional `id`; throws `AppError(400)` when `endYear < startYear`
+- [x] T009 [P] Create `WorkExperience.ts` — child entity with optional `id`; parses `startDate`/`endDate` as `Date`; throws `AppError(400)` when `endDate < startDate` or dates are invalid
+- [x] T010 [P] Create `CvDocument.ts` — value object holding `storagePath`, `originalFilename`, `mimeType`, `fileSize`, `uploadedAt`
+- [x] T011 Create `Candidate.ts` — aggregate root; throws `AppError(400)` when `firstName` or `lastName` is blank; trims names and phone/address; owns `Education[]`, `WorkExperience[]`, and optional `CvDocument`
+- [x] T012 Create `ICandidateRepository.ts` — interface with `save(candidate)`, `findById(id)`, `findAll()`, `existsByEmail(email)`
 
 ### 1.4 Infrastructure Layer (`backend/src/infrastructure/`)
 
