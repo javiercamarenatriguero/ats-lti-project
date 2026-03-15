@@ -86,9 +86,9 @@ full REST API consumable by the frontend.
 
 ### 2.3 Backend Tests (`backend/src/tests/`)
 
-- [ ] T025 [P] Create `createCandidateUseCase.test.ts` — mock `ICandidateRepository`; cover: all fields success, minimal fields, empty firstName (400), empty lastName (400), invalid email (400), duplicate email (409), education endYear < startYear (400), workExperience endDate < startDate (400)
-- [ ] T026 [P] Create `getCandidateByIdUseCase.test.ts` — mock repo; cover: found → returns DTO, not found → throws 404
-- [ ] T027 Create `candidates.test.ts` — Supertest via `createCandidateRouter(mockRepo)` mounted on a fresh Express app per test; mock `upload` middleware; cover: POST valid (201), POST missing firstName (400), POST invalid email (400), POST duplicate email (409), POST no CV (201), GET found (200), GET not found (404)
+- [x] T025 [P] Create `createCandidateUseCase.test.ts` — mock `ICandidateRepository`; cover: all fields success, minimal fields, empty firstName (400), empty lastName (400), invalid email (400), duplicate email (409), education endYear < startYear (400), workExperience endDate < startDate (400)
+- [x] T026 [P] Create `getCandidateByIdUseCase.test.ts` — mock repo; cover: found → returns DTO, not found → throws 404
+- [x] T027 Create `candidates.test.ts` — Supertest via `createCandidateRouter(mockRepo)` mounted on a fresh Express app per test; mock `upload` middleware; cover: POST valid (201), POST missing firstName (400), POST invalid email (400), POST duplicate email (409), POST no CV (201), GET found (200), GET not found (404)
 
 **Checkpoint G2**: `cd backend && npm test` — all 18 tests pass. Swagger UI at `http://localhost:3010/api-docs` shows GET /, POST /, GET /:id.
 
